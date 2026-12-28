@@ -168,7 +168,7 @@ fn a_chart_rebuilds_from_its_states_and_refuses_a_broken_one() {
         let states = states(&mut rng, n);
         let chart = Chart::<CAPACITY>::new(&states).unwrap();
         assert_eq!(Chart::<CAPACITY>::new(chart.states()), Ok(chart));
-        let mut broken = states.clone();
+        let mut broken = states;
         let victim = rng.below(n);
         match broken[victim].composition {
             // Another root: refused, as MultipleRoots or as whatever its old

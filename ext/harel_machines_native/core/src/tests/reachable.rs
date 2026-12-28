@@ -162,7 +162,7 @@ fn record_accepts_exactly_the_exit_sets_transitions_produce() {
             } else {
                 let mut reversed = subset.clone();
                 reversed.reverse();
-                std::vec![subset.clone(), reversed]
+                std::vec![subset, reversed]
             };
             for exited in candidates {
                 let accepted = LastActive::<SMALL>::new().record(&chart, &exited).is_ok();
