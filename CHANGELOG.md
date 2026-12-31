@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/seuros/harel_machines/compare/harel_machines/v0.2.0...harel_machines/v0.2.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([4ddfefa](https://github.com/seuros/harel_machines/commit/4ddfefa23ca3b615ea5edcb597ebe4706cf74a55))
+
 ## [0.2.0](https://github.com/seuros/harel_machines/compare/harel_machines/v0.1.3...harel_machines/v0.2.0) (2026-11-16)
 
 
